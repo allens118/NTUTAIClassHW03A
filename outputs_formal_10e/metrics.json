@@ -1,0 +1,10 @@
+{
+  "mse_to_nearest_real": 0.03344943202682771,
+  "epochs": 10,
+  "batch_size": 128,
+  "lr": 0.0002,
+  "latent_dim": 128,
+  "img_size": 64,
+  "num_samples": 38015,
+  "device": "cuda"
+}
